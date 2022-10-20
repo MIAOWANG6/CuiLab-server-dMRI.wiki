@@ -9,6 +9,8 @@
 
 `pip install notebook`
 
+## Map to Local Server
+
 `jupyter notebook`
 
 ![localhost&token](https://user-images.githubusercontent.com/52966164/196865464-dd0280d5-19c2-4f2b-82d4-2a44e9f21063.png)
