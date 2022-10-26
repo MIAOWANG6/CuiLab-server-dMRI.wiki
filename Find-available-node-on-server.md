@@ -1,0 +1,1 @@
+## `sinfo --partition q_cn`
