@@ -1,1 +1,1 @@
-### `du -ls`
+### `du -lh --max-depth 1`
